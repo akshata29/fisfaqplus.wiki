@@ -60,8 +60,7 @@ We recommend that you copy these values into a text file, using an application l
 
 1. Click on the "Deploy to Azure" button below.
 
-[![New Deployment to Azure](https://aka.ms/deploytoazurebutton)]
-(https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fakshata29%2Ffisfaqplus%2Fmain%2FDeployment%2Fazuredeploy.json)
+[![New Deployment to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fakshata29%2Ffisfaqplus%2Fmain%2FDeployment%2Fazuredeploy.json)
 
 [![Existing Deployment to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fakshata29%2Ffisfaqplus%2Fmain%2FDeployment%2Fazuredeployexisting.json)
 
